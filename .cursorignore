@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+.next/
+out/
+release/
+.erb/
+.idea/
+.vscode/
+.cursor/
+.cursorignore
+.cursorrules
+.cursorrules.md
+.cursorrules.md.

@@ -1,0 +1,68 @@
+/* Base CSS Variables for Multi-Tenant Theming */
+
+/* Default Theme - Zeus (Gold & Dark) */
+:root {
+  /* Brand Colors - RGB format for alpha channel support */
+  --color-brand-primary: 255, 215, 0; /* Gold */
+  --color-brand-secondary: 139, 69, 19; /* Saddle Brown */
+  --color-brand-accent: 224, 123, 57; /* Orange */
+
+  /* Surface Colors */
+  --color-surface-dark: 26, 26, 26; /* Dark background */
+  --color-surface-card: 26, 26, 26; /* Card background */
+
+  /* Gradient Stops */
+  --gradient-stop-1: #1a1a1a; /* Dark */
+  --gradient-stop-2: #8b4513; /* Brown */
+  --gradient-stop-3: #e07b39; /* Orange */
+  --gradient-stop-4: #ffd700; /* Gold */
+
+  /* Shadow Colors */
+  --shadow-dark: 0, 0, 0; /* Black for shadows */
+}
+
+/* Zeus Theme (explicit, same as default) */
+:root[data-theme='zeus'],
+.theme-zeus {
+  --color-brand-primary: 255, 215, 0;
+  --color-brand-secondary: 139, 69, 19;
+  --color-brand-accent: 224, 123, 57;
+  --color-surface-dark: 26, 26, 26;
+  --color-surface-card: 26, 26, 26;
+
+  --gradient-stop-1: #1a1a1a;
+  --gradient-stop-2: #8b4513;
+  --gradient-stop-3: #e07b39;
+  --gradient-stop-4: #ffd700;
+
+  --shadow-dark: 0, 0, 0;
+  --color-disabled: 108, 117, 125;
+  --gradient-primary-accent: linear-gradient(
+    135deg,
+    rgb(var(--color-brand-primary)) 0%,
+    rgb(var(--color-brand-accent)) 100%
+  );
+}
+
+/* Example: Apollo Theme (Blue & Purple) */
+:root[data-theme='apollo'],
+.theme-apollo {
+  --color-brand-primary: 59, 130, 246; /* Blue */
+  --color-brand-secondary: 147, 51, 234; /* Purple */
+  --color-brand-accent: 96, 165, 250; /* Light Blue */
+  --color-surface-dark: 17, 24, 39; /* Dark Blue-Gray */
+  --color-surface-card: 17, 24, 39;
+
+  --gradient-stop-1: #111827;
+  --gradient-stop-2: #1e3a8a;
+  --gradient-stop-3: #3b82f6;
+  --gradient-stop-4: #60a5fa;
+
+  --shadow-dark: 0, 0, 0;
+  --color-disabled: 108, 117, 125;
+  --gradient-primary-accent: linear-gradient(
+    135deg,
+    rgb(var(--color-brand-primary)) 0%,
+    rgb(var(--color-brand-accent)) 100%
+  );
+}

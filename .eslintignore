@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+release/
+**/dist/
+**/build/
+**/.next/
+**/out/
+**/release/
+
+# Cache
+.eslintcache
+.cache/
+**/.cache/
+
+# Coverage
+coverage/
+**/coverage/
+
+# Logs
+*.log
+logs/
+**/logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Config files (often have different rules)
+*.config.js
+*.config.ts
+**/.erb/
+
+# Generated files
+*.d.ts
+!src/**/*.d.ts
+

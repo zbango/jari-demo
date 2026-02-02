@@ -1,0 +1,25 @@
+{
+  "name": "@jari-demo/api-client",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/packages/api-client/src/index.js",
+  "types": "./dist/packages/api-client/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/packages/api-client/src/index.d.ts",
+      "import": "./dist/packages/api-client/src/index.js",
+      "require": "./dist/packages/api-client/src/index.js",
+      "default": "./dist/packages/api-client/src/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@jari-demo/data-models": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}

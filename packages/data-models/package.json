@@ -1,0 +1,22 @@
+{
+  "name": "@jari-demo/data-models",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/packages/data-models/src/index.js",
+  "types": "./dist/packages/data-models/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/packages/data-models/src/index.d.ts",
+      "import": "./dist/packages/data-models/src/index.js",
+      "require": "./dist/packages/data-models/src/index.js",
+      "default": "./dist/packages/data-models/src/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}
